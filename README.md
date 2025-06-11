@@ -13,7 +13,7 @@
 
 
 
-- 🔭 I’m currently working on VNR IT Solution
+- 🔭 I’m currently working on Gateway Technologies
 
 - 🌱 I’m currently learning **DSA**
 
