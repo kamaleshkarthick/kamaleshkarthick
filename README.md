@@ -1,7 +1,7 @@
 
   <!-- [Profile](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYTQydnFjMjhwdHl2djk5a2c5aXAyNzhyNXBxZzltc211Znd6cTViaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RbDKaczqWovIugyJmW/giphy.gif)-->
   <div align="center">
-  <img src="https://giphy.com/gifs/animation-abstract-pixel-art-rzcYzbp8BZmwWTUPFa" width="500" />
+  <img src="https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/844403" width="500" />
 </div>
 
 <br/>
