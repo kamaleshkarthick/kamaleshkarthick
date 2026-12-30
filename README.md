@@ -1,84 +1,77 @@
 
-<!-- Animated Header -->
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=200&section=header&text=Kamalesh%20Karthick&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer&descAlignY=55&descSize=18" />
+<sub>✦ INDEPENDENT DEVELOPER • INDIA • VOL. 01 ✦</sub>
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Building+Scalable+Applications;Learning+Something+New+Every+Day;Keep+Learning.+Keep+Building." alt="Typing SVG" />
-  </a>
+<br/>
 
-  <br/>
+<img src="./assets/retro-banner.svg" width="100%" alt="Kamalesh Karthick - Full Stack Developer"/>
 
-  <a href="https://www.linkedin.com/in/kamaleshkarthick/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:kamaleshkarthickshanmugam@gmail.com">
-    <img src="https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=19&pause=3000&color=BD382D&center=true&vCenter=true&width=450&lines=Learn.+Build.+Keep+creating.;Good+things+take+time." alt="Animated text"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/kamaleshkarthick/">LINKEDIN</a>
+&nbsp; ✳ &nbsp;
+<a href="mailto:kamaleshkarthickshanmugam@gmail.com">EMAIL</a>
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### 01 — The Developer / என்னைப் பற்றி
 
-<img align="right" width="260" src="https://media4.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" alt="Coding GIF" />
+I'm **Kamalesh Karthick**, a Full Stack Developer
+who enjoys turning ideas into meaningful software.
 
-- 💼 Developer at **Gateway Technologies**
-- 💻 Passionate about Full Stack Development
-- 🌱 Currently learning **DSA, AWS & AI**
-- ⚡ Interested in scalable applications and system design
-- 🎯 Always learning, always building
-
-<br clear="both"/>
+- Working at **Gateway Technologies**
+- Building full stack applications
+- Learning DSA, AWS and Artificial Intelligence
+- Interested in software architecture and system design
 
 ---
 
-### 🛠️ Tech Stack
+### 02 — The Toolbox
 
-**Frontend**
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,angular,bootstrap,tailwind" />
+<img src="https://skillicons.dev/icons?i=cs,java,js,html,css&theme=light" />
 
-**Backend**
+**Frameworks & Libraries**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,cs,dotnet,java" />
+<img src="https://skillicons.dev/icons?i=dotnet,react,angular,nodejs,express,tailwind,bootstrap&theme=light" />
 
-**Database**
+**Databases & Tools**
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-
-**Development Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,visualstudio,vscode&theme=light" />
 
 **Currently Exploring**
 
-<img src="https://skillicons.dev/icons?i=aws,python" />
+<img src="https://skillicons.dev/icons?i=aws,python&theme=light" />
 
 ---
 
-### 🚀 My Focus
+### 03 — In Progress
 
 ```text
-01  Full Stack Development
-02  Data Structures & Algorithms
-03  Cloud Computing & AWS
-04  System Design & Architecture
-05  Artificial Intelligence
+  ✳  Data Structures & Algorithms
+  ✳  Software Architecture
+  ✳  Cloud Engineering
+  ✳  Artificial Intelligence
 ```
 
 ---
 
 <div align="center">
 
-  <i>"Great software starts with curiosity and grows through consistency."</i>
+<img src="./assets/retro-footer.svg" width="100%" alt="Keep creating"/>
 
-  <br/><br/>
+<sub>DESIGNED WITH CURIOSITY. BUILT WITH PATIENCE.</sub>
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=100&section=footer" />
+<br/>
+
+<sub>கற்றல் தொடரட்டும்.</sub>
 
 </div>
