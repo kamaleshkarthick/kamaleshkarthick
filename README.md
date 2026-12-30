@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/catalogue.svg" width="100%" alt="Kamalesh Karthick - Full Stack Developer" />
+<img src="./catalogue.svg" width="100%" alt="Kamalesh Karthick - Full Stack Developer" />
 
 <sub>ENGINEERED WITH CURIOSITY. POWERED BY CONTINUOUS LEARNING.</sub>
 
