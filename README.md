@@ -1,77 +1,52 @@
-
 <div align="center">
 
-<sub>✦ INDEPENDENT DEVELOPER • INDIA • VOL. 01 ✦</sub>
+<img src="./assets/catalogue.svg" width="100%" alt="Kamalesh Karthick - Full Stack Developer" />
 
-<br/>
+<sub>ENGINEERED WITH CURIOSITY. POWERED BY CONTINUOUS LEARNING.</sub>
 
-<img src="./assets/retro-banner.svg" width="100%" alt="Kamalesh Karthick - Full Stack Developer"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=19&pause=3000&color=BD382D&center=true&vCenter=true&width=450&lines=Learn.+Build.+Keep+creating.;Good+things+take+time." alt="Animated text"/>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/kamaleshkarthick/">LINKEDIN</a>
-&nbsp; ✳ &nbsp;
-<a href="mailto:kamaleshkarthickshanmugam@gmail.com">EMAIL</a>
+[LinkedIn](https://www.linkedin.com/in/kamaleshkarthick/) · [Email](mailto:kamaleshkarthickshanmugam@gmail.com)
 
 </div>
 
 ---
 
-### 01 — The Developer / என்னைப் பற்றி
+### 01 / Developer specifications
 
-I'm **Kamalesh Karthick**, a Full Stack Developer
-who enjoys turning ideas into meaningful software.
-
-- Working at **Gateway Technologies**
-- Building full stack applications
-- Learning DSA, AWS and Artificial Intelligence
-- Interested in software architecture and system design
-
----
-
-### 02 — The Toolbox
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=cs,java,js,html,css&theme=light" />
-
-**Frameworks & Libraries**
-
-<img src="https://skillicons.dev/icons?i=dotnet,react,angular,nodejs,express,tailwind,bootstrap&theme=light" />
-
-**Databases & Tools**
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,visualstudio,vscode&theme=light" />
-
-**Currently Exploring**
-
-<img src="https://skillicons.dev/icons?i=aws,python&theme=light" />
-
----
-
-### 03 — In Progress
+Full Stack Developer at **Gateway Technologies**. I enjoy building software and understanding how systems work.
 
 ```text
-  ✳  Data Structures & Algorithms
-  ✳  Software Architecture
-  ✳  Cloud Engineering
-  ✳  Artificial Intelligence
+MODEL       KK-01
+ROLE        Full Stack Developer
+FOCUS       Software engineering
+STATUS      Learning & building
 ```
+
+### 02 / Technical inventory
+
+**Frontend**  
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=light" alt="Frontend tools" />
+
+**Backend**  
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,java&theme=light" alt="Backend tools" />
+
+**Databases**  
+<img src="https://skillicons.dev/icons?i=mongodb&theme=light" alt="MongoDB" />
+
+SQL Server
+
+### 03 / Research & development
+
+- Data Structures & Algorithms
+- AWS & Cloud Architecture
+- Artificial Intelligence
+- System Design
 
 ---
 
 <div align="center">
 
-<img src="./assets/retro-footer.svg" width="100%" alt="Keep creating"/>
+<sub>END OF CATALOGUE / TO BE CONTINUED...</sub>
 
-<sub>DESIGNED WITH CURIOSITY. BUILT WITH PATIENCE.</sub>
-
-<br/>
-
-<sub>கற்றல் தொடரட்டும்.</sub>
+**Learn. Build. Repeat.**
 
 </div>
